@@ -1,0 +1,164 @@
+body {
+    background: #f7f7f7;
+    color:#000000;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+    font-weight: 500;
+    
+
+}
+section, header {
+    width: 80%;
+    max-width: 800px;
+    margin: auto;
+    margin-bottom: 5rem;
+
+}
+
+header h1, h2, blockquote {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #000000;
+    margin: auto;
+}
+
+header h1 {
+    font-size: 7.451rem;
+    line-height: 1;
+     color: #000000;
+     margin: 5rem 0 1rem 0;
+}
+
+h2 {
+    font-size: 1.953rem;
+    margin: 3rem 0;
+}
+header h2 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 300;
+    color: #f58181;
+    font-style: oblique;
+    margin-bottom: 4rem;
+}
+
+p{
+
+line-height: 1.6;
+}
+    
+
+header p {
+    font-size: 1.562rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: black;
+}
+blockquote{
+margin: 10rem 0 2rem 0;
+ }
+
+blockquote {
+    line-height: 1.6;
+    font-style: italic;
+    font-size: 1.562rem;
+    hanging-punctuation: first;
+    text-indent: -0.6rem;
+}
+
+/*-- Styling links --*/
+a {
+    color:#000000;
+    text-decoration: none;
+    border-bottom: 2px dotted;
+    font-weight: 600;
+}
+a:hover { color:#AE821C}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/*-- navigation --*/
+.responsivenav {
+    background: #e27a9e;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logo {
+   font-size: 2rem; 
+   color: #000000;
+   font-family: 'Merriweather', serif;
+   font-weight: 600;
+   padding-left: 35px;
+}
+
+/*-- Adding responsive element to images --*/
+.gridimage {
+    display: grid;
+    column-gap: 5px;
+    grid-template-columns: repeat(auto-fill, minmax(100%, 1fr));
+border-spacing: 25pt;    
+}
+
+
+
+nav {
+    display: flex;
+    padding: 1.5rem 0;
+    font-size: 0.8rem;
+}
+
+nav ul {
+    text-align: right;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    list-style-type: none;
+    padding-right: 70px;
+}
+nav ul li {
+    display: inline;
+    margin: 5px;
+}
+nav a {
+    border-bottom: none;
+    color: #000000;
+    padding: 10px;
+}
+nav a:hover {
+    color: #b35d75;
+    transition: all 0.3s ease-in-out;
+}
+
+
+
+
+/*--footer--*/
+footer {
+    background: #ffffff;
+    color: #000000;
+    text-align: centre;
+    font size: 0.4rem;
+    padding: 2rem;
+}
+footer a {
+    color: #e27a9e;
+
+}
+.light {
+    background: #e27a9e;
+   padding: 4rem 0;
+}
+
+.center {
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+}
+
+
+
+.quote {
+    font-weight: bold;
+    font-size: large;
+}
